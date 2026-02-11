@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>FastAPI + htmx Sample</title>
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+</head>
+<body>
+    <h1>FastAPI + htmx サンプル</h1>
+
+    <button 
+        hx-get="/time"
+        hx-target="#result"
+        hx-swap="innerHTML">
+        現在時刻を取得
+    </button>
+
+    <div id="result">
+        <!-- ここが部分更新される -->
+    </div>
+
+</body>
+</html>
