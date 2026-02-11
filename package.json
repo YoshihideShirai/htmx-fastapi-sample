@@ -1,0 +1,16 @@
+{
+  "name": "htmx-fastapi-sample",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "cp node_modules/htmx.org/dist/htmx.min.js static/js/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "htmx.org": "^2.0.8"
+  }
+}
